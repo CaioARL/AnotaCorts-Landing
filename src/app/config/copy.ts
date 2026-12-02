@@ -400,7 +400,7 @@ export const COPY = {
     titleHighlight: 'Privacidade',
     description:
       'Como coletamos, usamos, armazenamos e protegemos seus dados pessoais, em conformidade com a LGPD.',
-    updatedAt: 'Atualizado em 6 de Novembro de 2026',
+    updatedAt: 'Atualizado em 1 de Dezembro de 2026',
     intro:
       'O Anota Corts tem o compromisso de proteger sua privacidade e seus dados pessoais. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e protegemos suas informações, em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).',
     controller: 'Anota Corts Tecnologia LTDA',

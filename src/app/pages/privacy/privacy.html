@@ -80,6 +80,19 @@
             <li>Informações de cartão de crédito (processadas por terceiros)</li>
             <li>Dados de faturamento</li>
           </ul>
+
+          <h3>Localização Aproximada (opcional)</h3>
+          <ul>
+            <li>
+              Pedida ao dono no login, e usada também quando você toca em "Usar a localização do
+              aparelho", somente para descobrir o fuso horário da barbearia
+            </li>
+            <li>
+              Guardamos apenas o fuso e o estado resultantes; a localização (coordenada) não é
+              armazenada
+            </li>
+            <li>Você pode negar a permissão e escolher o fuso manualmente</li>
+          </ul>
         </div>
       </section>
 
@@ -91,6 +104,11 @@
             <li>
               <strong>Prestação dos Serviços:</strong> Permitir o uso das funcionalidades do
               aplicativo
+            </li>
+            <li>
+              <strong>Fuso Horário da Barbearia:</strong> Definir a que dia e mês cada atendimento e
+              despesa pertence, a partir do endereço cadastrado ou da localização do aparelho, quando
+              você permite
             </li>
             <li><strong>Gestão de Conta:</strong> Criar e gerenciar sua conta de usuário</li>
             <li>
@@ -147,6 +165,14 @@
           <h3>Provedores de Infraestrutura</h3>
           <p>
             Serviços de hospedagem e armazenamento em nuvem que mantêm nossos sistemas funcionando.
+          </p>
+
+          <h3>Serviços de Localização do Sistema</h3>
+          <p>
+            Quando você permite o uso da localização do aparelho, a coordenada disponibilizada pelo
+            sistema é usada no geocodificador do Android ou do iOS. O app usa o país, o estado e,
+            quando necessário, a cidade, o bairro ou a sub-região para determinar o fuso horário.
+            O Anota Corts não armazena essa coordenada.
           </p>
 
           <h3>Autoridades Competentes</h3>
@@ -226,9 +252,28 @@
             <li>Demais dados: eliminados em até 30 dias</li>
           </ul>
 
+          <h3>Colaboradores Encerrados</h3>
+          <ul>
+            <li>
+              O cadastro de um colaborador encerrado (nome, e-mail, telefone, cargo, salário,
+              comissão e permissões) fica guardado enquanto a conta da barbearia existir, para poder
+              ser restaurado. Esse cadastro fica sob controle do dono da barbearia
+            </li>
+            <li>
+              O dono pode excluir o cadastro definitivamente a qualquer momento; as despesas e os
+              atendimentos ligados a ele continuam, mas sem exibir o nome pelo vínculo
+            </li>
+            <li>O colaborador pode pedir a exclusão à barbearia ou ao suporte do Anota Corts</li>
+            <li>Esses cadastros também são apagados com a exclusão da conta do dono</li>
+          </ul>
+
           <p>
-            <strong>Backup:</strong> Cópias de segurança podem ser mantidas por até 90 dias após a
-            eliminação.
+            <strong>Backup:</strong> Cópias de segurança podem guardar por até 35 dias itens já
+            apagados.
+          </p>
+          <p>
+            <strong>Registros de Auditoria:</strong> Podem manter dados de identificação e o
+            histórico das ações feitas na conta mesmo após a exclusão do cadastro.
           </p>
         </div>
       </section>
