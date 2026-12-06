@@ -706,7 +706,7 @@
 
 .explorer-phone {
   width: 248px;
-  aspect-ratio: 540 / 1079;
+  aspect-ratio: 540 / 1120;
   padding: 8px;
   border-radius: 38px;
   background: #0d0d38;
@@ -914,10 +914,10 @@
   .features-grid {
     grid-template-columns: 1fr;
   }
-  /* As três áreas dividem a largura (rolar abas para o lado passa despercebido) */
+  /* As quatro áreas dividem a largura (rolar abas para o lado passa despercebido) */
   .explorer-tabs {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     width: 100%;
     border-radius: 18px;
   }
@@ -925,7 +925,7 @@
     flex-direction: column;
     justify-content: center;
     gap: 0.25rem;
-    padding: 0.6rem 0.4rem;
+    padding: 0.6rem 0.25rem;
     border-radius: 14px;
     font-size: 0.8rem;
     line-height: 1.2;

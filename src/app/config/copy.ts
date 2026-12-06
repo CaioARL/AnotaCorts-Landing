@@ -162,18 +162,18 @@ export const COPY = {
             {
               icon: 'bx-credit-card',
               name: 'Formas de pagamento',
-              benefit: 'Pix, cartão ou dinheiro, tudo separado',
+              benefit: 'Pix, cartão, dinheiro ou fiado',
               description:
-                'Informe como cada atendimento e cada despesa foi pago e veja os totais por forma de pagamento.',
+                'Informe como cada atendimento foi pago: dinheiro, Pix, cartão de débito, cartão de crédito ou fiado. As despesas também guardam a forma de pagamento.',
               image: 'features/pagamentos.webp',
-              tutorial: 'dashboard',
+              tutorial: 'gerenciar',
             },
             {
               icon: 'bx-sync',
               name: 'Cadastro recorrente',
               benefit: 'O que se repete, o app anota sozinho',
               description:
-                'Serviços e despesas que se repetem, como o aluguel do mês, são registrados automaticamente.',
+                'Ao lançar uma despesa que se repete, como o aluguel, marque "Recorrente (mensal)?" e o app lança os próximos meses sozinho. O salário fixo dos colaboradores também entra todo mês.',
               image: 'features/recorrente.webp',
               tutorial: 'faq',
             },
@@ -198,7 +198,7 @@ export const COPY = {
               name: 'Serviços mais vendidos',
               benefit: 'Saiba o que seus clientes mais pedem',
               description:
-                'Descubra quais serviços mais saem para ajustar preços, montar combos e criar promoções.',
+                'Descubra quais serviços e produtos mais saem para ajustar preços, montar combos e criar promoções.',
               image: 'features/mais-vendidos.webp',
               tutorial: 'dashboard',
             },
@@ -210,6 +210,49 @@ export const COPY = {
                 'Acompanhe a fidelização com o intervalo médio entre as visitas e os clientes novos do período.',
               image: 'features/retorno.webp',
               tutorial: 'dashboard',
+            },
+          ],
+        },
+        {
+          id: 'equipe',
+          label: 'Gerencie a equipe',
+          icon: 'bx-id-card',
+          items: [
+            {
+              icon: 'bx-user-plus',
+              name: 'Cadastro de colaboradores',
+              benefit: 'Toda a equipe organizada no app',
+              description:
+                'Cadastre barbeiros e recepcionistas, veja quem está ativo e pause ou encerre quando precisar.',
+              image: 'features/equipe.webp',
+              tutorial: 'equipe',
+            },
+            {
+              icon: 'bx-money',
+              name: 'Salário e comissão',
+              benefit: 'Salário fixo, comissão ou os dois',
+              description:
+                'Escolha salário fixo, comissão ou os dois, com o percentual sobre serviços e produtos e o dia do pagamento.',
+              image: 'features/remuneracao.webp',
+              tutorial: 'equipe',
+            },
+            {
+              icon: 'bx-lock-alt',
+              name: 'Permissões de acesso',
+              benefit: 'Cada um vê só o que precisa',
+              description:
+                'Dê um login para cada colaborador e escolha, por área, o que ele pode ver, criar e editar.',
+              image: 'features/permissoes.webp',
+              tutorial: 'equipe',
+            },
+            {
+              icon: 'bx-user-check',
+              name: 'Painel do colaborador',
+              benefit: 'O barbeiro acompanha o próprio mês',
+              description:
+                'Cada colaborador vê os atendimentos dele e quanto tem a receber no mês.',
+              image: 'features/painel-colaborador.webp',
+              tutorial: 'equipe',
             },
           ],
         },
