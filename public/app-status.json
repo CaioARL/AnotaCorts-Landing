@@ -1,6 +1,6 @@
 {
-  "status": "MAINTENANCE",
-  "maintenanceMessage": "Estamos atualizando o AnotaCorts para trazer novidades. Voltamos em poucos minutos!",
+  "status": "OPERATIONAL",
+  "maintenanceMessage": null,
   "latestVersion": {
     "android": "1.9.0",
     "ios": "1.9.0"
