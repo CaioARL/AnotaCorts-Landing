@@ -35,8 +35,9 @@ export class Tutorial {
 
   sections: SectionLink[] = [
     { id: 'inicio', label: 'Primeiros passos', number: '01' },
-    { id: 'dashboard', label: 'Dashboard', number: '02' },
+    { id: 'dashboard', label: 'Início (Dashboard)', number: '02' },
     { id: 'gerenciar', label: 'Gerenciar', number: '03' },
+    { id: 'equipe', label: 'Equipe', number: '04' },
     // { id: 'ranking', label: 'Ranking', number: '04' },
     { id: 'perfil', label: 'Perfil', number: '05' },
     { id: 'assinatura', label: 'Assinatura', number: '06' },
@@ -62,9 +63,15 @@ export class Tutorial {
     },
     {
       sectionId: 'inicio',
+      title: 'Confirmar e-mail',
+      description: 'Digitar o código de 6 dígitos enviado por e-mail depois do cadastro',
+      keywords: 'confirmar e-mail email codigo 6 digitos verificar reenviar corrigir cadastro',
+    },
+    {
+      sectionId: 'inicio',
       title: 'Fazer login',
-      description: 'Como entrar na sua conta',
-      keywords: 'login entrar acessar conta email senha',
+      description: 'Como entrar na sua conta (e-mail e senha, Google ou Apple)',
+      keywords: 'login entrar acessar conta email senha google apple',
     },
     {
       sectionId: 'inicio',
@@ -73,31 +80,54 @@ export class Tutorial {
       keywords: 'esqueci senha recuperar redefinir codigo email perdi nova senha',
     },
     {
+      sectionId: 'inicio',
+      title: 'Tour guiado',
+      description: 'Conhecer o app passo a passo e rever o tutorial quando quiser',
+      keywords: 'tour guiado tutorial ajuda passo a passo rever pular proximo interrogação',
+    },
+    {
       sectionId: 'dashboard',
-      title: 'Escolher o período (Semana, Mês, Ano)',
-      description: 'Filtrar dados por semana, mês, ano ou período personalizado',
-      keywords: 'periodo semana mes ano personalizado data filtro datas dashboard',
+      title: 'Escolher o período (Diário, Semana, Mês, Ano)',
+      description: 'Filtrar dados por dia, semana, mês, ano ou datas personalizadas',
+      keywords: 'periodo diario dia semana mes ano personalizado data filtro datas dashboard inicio',
     },
     {
       sectionId: 'dashboard',
       title: 'Indicadores financeiros',
-      description: 'Receita, lucro, ticket médio, margem, novos clientes, retorno',
+      description: 'Receita, lucro, despesas, comissão, fiados, retiradas, ticket médio e margem',
       keywords:
-        'receita lucro ticket medio margem clientes novos retorno frequencia indicadores cards',
+        'receita lucro despesas comissão fiados retiradas ticket medio margem clientes novos retorno frequencia indicadores cards detalhe',
+    },
+    {
+      sectionId: 'dashboard',
+      title: 'Fiados a receber',
+      description: 'Ver quem deve e dar baixa quando o cliente pagar',
+      keywords: 'fiado fiados receber recebido devendo pagar depois baixa cliente deve',
+    },
+    {
+      sectionId: 'dashboard',
+      title: 'Resumo da equipe no Início',
+      description: 'Salários, comissões, vales e quanto pagar a cada colaborador',
+      keywords: 'equipe resumo a pagar salario comissão vale colaborador produção mês',
     },
     {
       sectionId: 'dashboard',
       title: 'Gráficos e rankings',
-      description: 'Evolução financeira, horários de pico, serviços mais vendidos',
+      description: 'Evolução financeira, horários de pico, serviços e produtos mais vendidos',
       keywords:
-        'grafico evolução financeira custos atendimentos dia semana horarios pico serviços vendidos despesas categoria pagamento',
+        'grafico evolução financeira custos atendimentos dia semana horarios pico serviços produtos vendidos despesas categoria pagamento',
+    },
+    {
+      sectionId: 'dashboard',
+      title: 'Exportar relatório em PDF',
+      description: 'Gerar o fechamento de caixa do período e compartilhar',
+      keywords: 'pdf exportar relatorio fechamento caixa compartilhar contador imprimir',
     },
     {
       sectionId: 'gerenciar',
-      title: 'Editar barbearia e horários',
-      description: 'Atualizar dados da barbearia e horários de funcionamento',
-      keywords:
-        'barbearia editar nome telefone endereço horario funcionamento abertura fechamento dias semana',
+      title: 'Editar dados da barbearia',
+      description: 'Atualizar nome, telefone e endereço da barbearia',
+      keywords: 'barbearia editar nome telefone endereço informações',
     },
     {
       sectionId: 'gerenciar',
@@ -120,8 +150,15 @@ export class Tutorial {
     {
       sectionId: 'gerenciar',
       title: 'Criar novo atendimento',
-      description: 'Agendar um corte, barba ou serviço para um cliente',
-      keywords: 'criar novo corte barba servico cliente data hora pagamento status',
+      description: 'Agendar ou registrar um corte, barba, serviço ou venda de produto',
+      keywords:
+        'criar novo atendimento corte barba servico produto cliente data hora pagamento colaborador desconto',
+    },
+    {
+      sectionId: 'gerenciar',
+      title: 'Atendimento fiado',
+      description: 'Registrar um atendimento que o cliente vai pagar depois',
+      keywords: 'fiado pagar depois devendo forma pagamento atendimento receita',
     },
     {
       sectionId: 'gerenciar',
@@ -133,27 +170,71 @@ export class Tutorial {
     {
       sectionId: 'gerenciar',
       title: 'Filtrar e ordenar atendimentos',
-      description: 'Filtrar por status, ordenar por data, valor ou nome',
-      keywords: 'atendimento filtro filtrar ordenar buscar pesquisar status data valor nome',
+      description: 'Filtrar por status ou colaborador, ordenar por data, cliente, valor ou status',
+      keywords:
+        'atendimento filtro filtrar ordenar buscar pesquisar status colaborador data valor nome cliente',
     },
     {
       sectionId: 'gerenciar',
       title: 'Cadastrar serviço',
-      description: 'Adicionar serviços com preço e duração',
-      keywords: 'servico cadastrar adicionar novo preço duração corte barba sobrancelha categoria',
+      description: 'Adicionar serviços com preço, duração e cor',
+      keywords: 'servico cadastrar adicionar novo preço duração cor corte barba sobrancelha',
     },
     {
       sectionId: 'gerenciar',
-      title: 'Ativar/desativar serviço',
-      description: 'Ligar ou desligar um serviço sem excluir o histórico',
-      keywords: 'servico ativar desativar ligar desligar toggle interruptor histórico',
+      title: 'Inativar/ativar serviço',
+      description: 'Tirar um serviço dos novos atendimentos sem excluir o histórico',
+      keywords: 'servico ativar desativar inativar olho ocultar histórico',
+    },
+    {
+      sectionId: 'gerenciar',
+      title: 'Cadastrar produto e controlar estoque',
+      description: 'Adicionar produtos à venda com preço e estoque',
+      keywords: 'produto produtos cadastrar estoque vender pomada shampoo oleo codigo barras preço',
     },
     {
       sectionId: 'gerenciar',
       title: 'Registrar nova despesa',
-      description: 'Cadastrar gastos da barbearia (aluguel, produtos, salários)',
+      description: 'Cadastrar gastos, pagamento do dono (pró-labore) ou retirada do dono',
       keywords:
-        'despesa gasto registrar adicionar nova aluguel produto salario conta categoria subcategoria pagamento',
+        'despesa gasto registrar adicionar nova aluguel produto salario conta categoria subcategoria pagamento fornecedor pro-labore prolabore retirada dono',
+    },
+    {
+      sectionId: 'gerenciar',
+      title: 'Auditoria',
+      description: 'Ver quem criou, editou ou excluiu dados da barbearia e quando',
+      keywords: 'auditoria historico alterações quem mudou editou excluiu registro log colaborador',
+    },
+    {
+      sectionId: 'gerenciar',
+      title: 'Importar planilha',
+      description: 'Trazer serviços, clientes e atendimentos de uma planilha CSV',
+      keywords: 'importar planilha csv excel caderno migrar modelo serviços clientes atendimentos',
+    },
+    {
+      sectionId: 'equipe',
+      title: 'Cadastrar colaborador',
+      description: 'Adicionar alguém da equipe com salário, comissão ou misto',
+      keywords:
+        'equipe colaborador funcionario barbeiro cadastrar novo salario comissão misto pagamento cargo',
+    },
+    {
+      sectionId: 'equipe',
+      title: 'Dar acesso ao app para o colaborador',
+      description: 'Convidar por e-mail e escolher as permissões',
+      keywords: 'acesso app convite email permissões modelo barbeiro recepção gerente colaborador login',
+    },
+    {
+      sectionId: 'equipe',
+      title: 'Pausar, lançar vale ou encerrar colaborador',
+      description: 'Ações de cada colaborador e o limite de vagas do plano',
+      keywords: 'pausar vale adiantamento encerrar remover restaurar limite vagas plano colaborador',
+    },
+    {
+      sectionId: 'equipe',
+      title: 'O que o colaborador vê',
+      description: 'Meu Painel com comissão, vales e os atendimentos dele',
+      keywords: 'meu painel colaborador comissão receber vales atendimentos permissões',
     },
     // {
     //   sectionId: 'ranking',
@@ -170,8 +251,20 @@ export class Tutorial {
     {
       sectionId: 'perfil',
       title: 'Alterar senha',
-      description: 'Trocar a senha atual por uma nova',
-      keywords: 'senha alterar trocar mudar nova atual',
+      description: 'Trocar a senha em Perfil → Privacidade',
+      keywords: 'senha alterar trocar mudar nova atual privacidade segurança',
+    },
+    {
+      sectionId: 'perfil',
+      title: 'Trocar o fuso horário',
+      description: 'A bandeira no canto da foto define o fuso da barbearia',
+      keywords: 'fuso horario bandeira pais estado horario dia mes',
+    },
+    {
+      sectionId: 'perfil',
+      title: 'Lembretes da equipe',
+      description: 'Receber também os avisos dos atendimentos dos colaboradores',
+      keywords: 'lembretes equipe aviso corte proximo agendamento atrasado colaboradores',
     },
     {
       sectionId: 'perfil',
@@ -195,9 +288,27 @@ export class Tutorial {
     {
       sectionId: 'assinatura',
       title: 'Assinar um plano',
-      description: 'Escolher e assinar um plano AnotaCorts',
+      description: 'Escolher um plano e pagar com PIX ou cartão',
       keywords:
-        'assinatura plano assinar contratar comprar app store iphone android pix cartão pagamento',
+        'assinatura plano assinar contratar comprar app store iphone android pix cartão pagamento mensal anual teste gratis',
+    },
+    {
+      sectionId: 'assinatura',
+      title: 'Pagar com cartão',
+      description: 'Assinar usando um cartão salvo ou cadastrar um novo',
+      keywords: 'pagar cartão cartao credito assinar salvo novo pagamento',
+    },
+    {
+      sectionId: 'assinatura',
+      title: 'Meus Cartões',
+      description: 'Adicionar e remover cartões salvos',
+      keywords: 'meus cartões cartao credito adicionar novo remover excluir salvo titular',
+    },
+    {
+      sectionId: 'assinatura',
+      title: 'Atualizar método de pagamento',
+      description: 'Trocar entre cartão e PIX nas próximas cobranças',
+      keywords: 'atualizar trocar metodo forma pagamento cartão pix renovação cobrança',
     },
     {
       sectionId: 'assinatura',
@@ -207,15 +318,9 @@ export class Tutorial {
     },
     {
       sectionId: 'assinatura',
-      title: 'Gerenciar cartões',
-      description: 'Adicionar, remover e definir cartão padrão',
-      keywords: 'cartão cartao credito debito adicionar novo remover excluir padrão renovação',
-    },
-    {
-      sectionId: 'assinatura',
       title: 'Cancelar assinatura',
-      description: 'Como cancelar seu plano',
-      keywords: 'cancelar assinatura plano encerrar parar',
+      description: 'Como cancelar seu plano e quando há reembolso',
+      keywords: 'cancelar assinatura plano encerrar parar reembolso estorno 7 dias',
     },
     {
       sectionId: 'notificacoes',
@@ -239,8 +344,8 @@ export class Tutorial {
     {
       sectionId: 'suporte',
       title: 'Falar com o suporte',
-      description: 'Entrar em contato com a equipe AnotaCorts',
-      keywords: 'suporte contato ajuda atendimento equipe falar contatar',
+      description: 'Ajuda e Suporte e o Grupo do WhatsApp',
+      keywords: 'suporte contato ajuda atendimento equipe falar contatar whatsapp grupo comunidade',
     },
   ];
 

@@ -138,7 +138,7 @@
               <span class="section-tag">PRIMEIROS PASSOS</span>
               <h2 class="t-section-title">Comece a usar o AnotaCorts</h2>
               <p class="t-section-sub">
-                Crie sua conta, faça login e recupere sua senha quando precisar.
+                Crie sua conta, confirme seu e-mail, faça login e conheça o app pelo tour guiado.
               </p>
             </div>
           </div>
@@ -157,18 +157,15 @@
             </div>
 
             <p class="t-text">
-              O cadastro tem <strong>3 etapas</strong>. Os dados são salvos automaticamente conforme
-              você avança.
+              O cadastro tem <strong>3 etapas</strong> e termina com a
+              <strong>confirmação do e-mail</strong>. A barra no topo mostra em qual etapa você está.
             </p>
 
             <h4 class="t-step-title">Etapa 1 — Dados pessoais</h4>
             <ol class="t-list">
-              <li>Digite seu nome completo.</li>
+              <li>Digite seu nome (campo <strong>"Nome de usuário"</strong>).</li>
               <li>Informe um e-mail válido (será usado para login e recuperação de senha).</li>
-              <li>
-                Crie uma senha forte (mínimo 6 caracteres, com maiúscula, minúscula, número e
-                caractere especial).
-              </li>
+              <li>Crie uma senha com no mínimo 6 caracteres, com pelo menos uma letra e um número.</li>
               <li>Confirme a senha digitando ela de novo.</li>
               <li>Informe seu telefone (formato (00) 00000-0000 — o app formata sozinho).</li>
               <li>Informe seu CPF (o app formata e valida automaticamente).</li>
@@ -179,7 +176,7 @@
               <img
                 loading="lazy"
                 src="tutorial/screenshorts/cadastro/etapa1.svg"
-                alt="Tela de cadastro - etapa 1"
+                alt="Cadastro, etapa 1: nome, e-mail, senha, telefone e CPF"
               />
             </figure>
 
@@ -195,7 +192,7 @@
               <img
                 loading="lazy"
                 src="tutorial/screenshorts/cadastro/etapa2.svg"
-                alt="Tela de cadastro - etapa 2"
+                alt="Cadastro, etapa 2: endereço preenchido a partir do CEP"
               />
             </figure>
 
@@ -206,14 +203,37 @@
               <li>Se não tiver CNPJ, marque a opção <strong>"Não possuo CNPJ"</strong>.</li>
               <li>Toque em <strong>"Finalizar Cadastro"</strong>.</li>
             </ol>
-            <div class="t-success">✅ Pronto! Você já entra direto no app.</div>
+
+            <h4 class="t-step-title">Confirme seu e-mail</h4>
+            <ol class="t-list">
+              <li>Abra seu e-mail: enviamos um <strong>código de 6 dígitos</strong>.</li>
+              <li>Digite o código no app e toque em <strong>"Confirmar e-mail"</strong>.</li>
+              <li>
+                Não chegou? Confira o spam e toque em <strong>"Reenviar código"</strong> (o botão
+                libera depois de alguns segundos).
+              </li>
+              <li>
+                Digitou o e-mail errado? Toque em <strong>"E-mail errado? Corrigir"</strong>.
+              </li>
+            </ol>
+            <div class="t-success">
+              ✅ Pronto! Com o e-mail confirmado você entra no app e o tour guiado começa (veja 1.4).
+            </div>
 
             <div class="media-row">
               <figure class="tutorial-media tutorial-media--phone">
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/cadastro/etapa3.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Cadastro, etapa 3: nome da barbearia e opção Não possuo CNPJ"
+                />
+              </figure>
+
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/cadastro/etapa4.svg"
+                  alt="Tela Confirme seu e-mail com o campo do código de 6 dígitos"
                 />
               </figure>
 
@@ -235,7 +255,7 @@
                   class="video-play-btn"
                   type="button"
                   (click)="cadastroVid.play()"
-                  aria-label="Reproduzir vídeo"
+                  aria-label="Reproduzir vídeo: cadastro de conta"
                 >
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5v14l11-7z" />
@@ -259,16 +279,20 @@
               <li>Toque em <strong>"Entrar"</strong>.</li>
               <li>Na primeira vez, aceite os Termos de Uso.</li>
             </ol>
+            <p class="t-text">
+              Também dá para entrar com <strong>"Continuar com Google"</strong>. No iPhone aparece
+              ainda <strong>"Continuar com Apple"</strong>.
+            </p>
             <div class="t-tip">
               💡 <strong>Dica:</strong> Se esqueceu a senha, toque em "Esqueceu a senha?" logo
-              abaixo do botão.
+              acima do botão "Entrar".
             </div>
 
             <figure class="tutorial-media tutorial-media--phone">
               <img
                 loading="lazy"
                 src="tutorial/screenshorts/login/etapa1.svg"
-                alt="Tela de cadastro - etapa 3"
+                alt="Tela de login com e-mail, senha e Continuar com Google"
               />
             </figure>
           </article>
@@ -299,7 +323,7 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/login/etapa2.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Tela Redefinir senha com código de recuperação e nova senha"
                 />
               </figure>
 
@@ -318,7 +342,7 @@
                   class="video-play-btn"
                   type="button"
                   (click)="loginVid.play()"
-                  aria-label="Reproduzir vídeo"
+                  aria-label="Reproduzir vídeo: recuperar a senha"
                 >
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5v14l11-7z" />
@@ -326,6 +350,39 @@
                 </button>
               </figure>
             </div>
+          </article>
+
+          <!-- 1.4 -->
+          <article class="t-card">
+            <h3 class="t-card-title">1.4 Tour guiado</h3>
+            <div class="t-meta">
+              <div class="t-meta-item">
+                <strong>Para que serve:</strong> Mostrar, passo a passo, onde fica cada função do
+                app.
+              </div>
+              <div class="t-meta-item">
+                <strong>Quando aparece:</strong> Logo depois do primeiro acesso. Depois, quando você
+                quiser.
+              </div>
+            </div>
+            <ol class="t-list">
+              <li>Cada passo destaca uma parte da tela e explica para que ela serve.</li>
+              <li>Toque em <strong>"Próximo"</strong> para avançar ou em "Voltar" para rever.</li>
+              <li>Toque em <strong>"Pular"</strong> para fechar o tour.</li>
+            </ol>
+            <div class="t-tip">
+              💡 Para ver de novo: toque no ícone <strong>"?"</strong> no topo das telas principais
+              (mostra o tour daquela tela) ou vá em <strong>Perfil → Rever tutorial</strong> (refaz
+              o tour completo).
+            </div>
+
+            <figure class="tutorial-media tutorial-media--phone">
+              <img
+                loading="lazy"
+                src="tutorial/screenshorts/tour/etapa1.svg"
+                alt="Tour guiado destacando a aba Gerenciar, com os botões Pular, Voltar e Próximo"
+              />
+            </figure>
           </article>
         </section>
       }
@@ -338,10 +395,11 @@
           <div class="t-section-head">
             <span class="t-section-num">02</span>
             <div>
-              <span class="section-tag">DASHBOARD</span>
+              <span class="section-tag">INÍCIO (DASHBOARD)</span>
               <h2 class="t-section-title">Painel principal</h2>
               <p class="t-section-sub">
-                Resumo financeiro e operacional da sua barbearia em um só lugar.
+                Resumo financeiro e operacional da sua barbearia: receita, lucro, fiados, equipe e
+                gráficos em um só lugar.
               </p>
             </div>
           </div>
@@ -349,34 +407,35 @@
           <article class="t-card">
             <div class="t-meta">
               <div class="t-meta-item">
-                <strong>Para que serve:</strong> Ver receita, lucro, ticket médio, despesas,
-                horários de pico, serviços mais vendidos e muito mais.
+                <strong>Para que serve:</strong> Ver receita, lucro, despesas, comissão da equipe,
+                fiados, horários de pico, serviços e produtos mais vendidos e muito mais.
               </div>
               <div class="t-meta-item">
-                <strong>Como acessar:</strong> Aba "Dashboard" (primeiro ícone na barra inferior).
+                <strong>Como acessar:</strong> Aba "Início" (primeiro ícone na barra inferior).
               </div>
             </div>
 
             <h4 class="t-step-title">2.1 Escolher o período</h4>
             <p class="t-text">No topo da tela você tem 4 botões:</p>
             <ul class="t-bullets">
-              <li><strong>Semana</strong> — últimos 7 dias</li>
-              <li><strong>Mês</strong> — mês atual</li>
-              <li><strong>Ano</strong> — ano todo</li>
-              <li><strong>Personalizado</strong> — você escolhe data inicial e final</li>
+              <li><strong>Diário</strong> — um dia (começa em hoje)</li>
+              <li><strong>Semana</strong> — uma semana (começa na semana atual)</li>
+              <li><strong>Mês</strong> — um mês (começa no mês atual)</li>
+              <li><strong>Ano</strong> — um ano (começa no ano atual)</li>
             </ul>
 
-            <p class="t-text"><strong>Para usar período personalizado:</strong></p>
+            <p class="t-text"><strong>Para escolher datas específicas:</strong></p>
             <ol class="t-list">
-              <li>Toque em <strong>"Personalizado"</strong>.</li>
-              <li>Digite a data de início (formato DD/MM/AAAA).</li>
-              <li>Digite a data final (formato DD/MM/AAAA).</li>
+              <li>
+                Toque nas datas logo abaixo dos botões (ex.: <strong>01/11/2026 - 30/11/2026</strong>).
+              </li>
+              <li>No calendário, toque no dia inicial e depois no dia final.</li>
               <li>Toque em <strong>"Aplicar"</strong>.</li>
             </ol>
 
             <div class="t-tip">
-              💡 Use as setas (◀ ▶) ao lado do período pra navegar entre semanas/meses/anos
-              anteriores ou seguintes.
+              💡 Use as setas (◀ ▶) ao lado do nome do período (ex.: "Novembro 2026") pra ver os
+              dias, semanas, meses ou anos anteriores ou seguintes.
             </div>
 
             <figure class="tutorial-media tutorial-media--phone" #dashPeriodoFig>
@@ -394,7 +453,7 @@
                 class="video-play-btn"
                 type="button"
                 (click)="dashPeriodoVid.play()"
-                aria-label="Reproduzir vídeo"
+                aria-label="Reproduzir vídeo: escolher o período"
               >
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M8 5v14l11-7z" />
@@ -404,51 +463,143 @@
 
             <h4 class="t-step-title">2.2 Entender os indicadores</h4>
             <p class="t-text">
-              Cada cartão tem um ícone de informação (ℹ️) — toque pra ver a explicação.
+              Toque em qualquer cartão pra abrir o detalhe com a explicação do número (por
+              exemplo, o <strong>Detalhe do Lucro</strong> mostra de onde vem o lucro). O ícone de
+              informação (ℹ️) de cada cartão também explica o cálculo.
             </p>
 
             <div class="t-grid-2">
               <div class="t-mini-card">
                 <strong class="t-mini-card-title">Cartões financeiros</strong>
                 <ul class="t-bullets">
-                  <li><strong>Receita</strong> — total que entrou no período</li>
-                  <li><strong>Lucro Líquido</strong> — receita menos despesas</li>
-                  <li><strong>Ticket Médio</strong> — quanto cada cliente gasta em média</li>
-                  <li><strong>Margem (%)</strong> — quanto sobra de cada R$ recebido</li>
+                  <li>
+                    <strong>Receita</strong> — o que entrou com atendimentos concluídos e pagos
+                  </li>
+                  <li><strong>Atendimentos</strong> — quantos atendimentos foram concluídos</li>
+                  <li>
+                    <strong>Lucro</strong> — receita menos despesas e comissões da equipe
+                  </li>
+                  <li><strong>Despesas</strong> — total de gastos do período</li>
+                  <li>
+                    <strong>Comissão da equipe</strong> — quanto a equipe ganhou; o cartão avisa se
+                    o valor já está nas despesas ou se é descontado à parte do lucro
+                  </li>
+                  <li><strong>Fiados</strong> — quanto os clientes ainda têm a pagar</li>
+                  <li>
+                    <strong>Retiradas</strong> — o que o dono retirou do caixa (não entra nas
+                    despesas nem no lucro)
+                  </li>
                 </ul>
               </div>
               <div class="t-mini-card">
-                <strong class="t-mini-card-title">Cartões de clientes</strong>
+                <strong class="t-mini-card-title">Métricas de Cliente</strong>
                 <ul class="t-bullets">
+                  <li><strong>Ticket Médio</strong> — quanto cada atendimento rende em média</li>
+                  <li><strong>Margem</strong> — quanto sobra de cada R$ recebido</li>
                   <li><strong>Novos Clientes</strong> — quantos clientes novos chegaram</li>
                   <li>
-                    <strong>Frequência de Retorno</strong> — em média, de quantos em quantos dias o
-                    cliente volta
+                    <strong>Freq. Retorno</strong> — em média, de quantos em quantos dias o cliente
+                    volta
                   </li>
                 </ul>
               </div>
             </div>
 
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/dashboard/etapa2.svg"
+                  alt="Cartões de Receita, Atendimentos, Lucro, Despesas, Comissão da equipe, Fiados e Retiradas"
+                />
+              </figure>
+
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/dashboard/metricas.svg"
+                  alt="Métricas de Cliente: Ticket Médio, Margem, Novos Clientes e Freq. Retorno"
+                />
+              </figure>
+
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/dashboard/detalhe-lucro.svg"
+                  alt="Detalhe do Lucro mostrando receita, despesas e comissão da equipe do período"
+                />
+              </figure>
+            </div>
+
+            <h4 class="t-step-title">2.3 Fiados a receber</h4>
+            <p class="t-text">
+              Atendimento <strong>fiado</strong> é aquele que foi feito e ainda não foi pago. Ele fica
+              fora da receita e do lucro até o cliente pagar.
+            </p>
+            <ol class="t-list">
+              <li>Toque no cartão <strong>"Fiados"</strong> pra ver a lista de quem deve.</li>
+              <li>Quando o cliente pagar, toque em <strong>"Recebido"</strong> no atendimento.</li>
+              <li>
+                Escolha como ele pagou (Dinheiro, PIX, Cartão Débito ou Cartão Crédito) e toque em
+                <strong>"Continuar"</strong>.
+              </li>
+              <li>O valor sai dos fiados e passa a contar na receita.</li>
+            </ol>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/dashboard/fiados.svg"
+                  alt="Lista de Fiados a receber com o botão Recebido em cada atendimento"
+                />
+              </figure>
+
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/dashboard/fiado-receber.svg"
+                  alt="Janela Receber fiado para escolher a forma de pagamento"
+                />
+              </figure>
+            </div>
+
+            <h4 class="t-step-title">2.4 Aba Equipe</h4>
+            <p class="t-text">
+              Ao lado de "Visão Geral", a aba <strong>"Equipe"</strong> mostra quanto a equipe
+              produziu e quanto você tem a pagar no mês:
+            </p>
+            <ul class="t-bullets">
+              <li><strong>Total da equipe no mês</strong> — salários, vales e despesas</li>
+              <li>
+                <strong>Por pessoa</strong> — salário, comissão, vales, despesas e o valor
+                <strong>"A pagar"</strong>
+              </li>
+              <li>
+                <strong>"Ver atendimentos"</strong> — lista os atendimentos do mês de cada um (o total
+                conta só os concluídos)
+              </li>
+              <li><strong>"Gerenciar equipe"</strong> — atalho pro cadastro da equipe (seção 4)</li>
+            </ul>
+
             <figure class="tutorial-media tutorial-media--phone">
               <img
                 loading="lazy"
-                src="tutorial/screenshorts/dashboard/etapa2.svg"
-                alt="Tela de cadastro - etapa 3"
+                src="tutorial/screenshorts/dashboard/equipe.svg"
+                alt="Aba Equipe do Início com o total da equipe no mês e o resumo de cada colaborador"
               />
             </figure>
 
-            <h4 class="t-step-title">2.3 Gráficos e rankings</h4>
+            <h4 class="t-step-title">2.5 Gráficos e rankings</h4>
             <p class="t-text">Rolando a tela, você vê:</p>
             <ul class="t-bullets">
-              <li><strong>Evolução Financeira</strong> — gráfico de receita vs. despesa por dia</li>
-              <li><strong>Distribuição de Custos</strong> — quanto é fixo vs. variável</li>
-              <li>
-                <strong>Atendimentos por Dia da Semana</strong> — qual seu dia mais movimentado
-              </li>
+              <li><strong>Evolução Financeira</strong> — receita e despesas ao longo do período</li>
+              <li><strong>Distribuição de Custos</strong> — quanto é fixo e quanto é variável</li>
+              <li><strong>Atendimentos por Dia</strong> — qual seu dia mais movimentado</li>
               <li><strong>Horários de Pico</strong> — quais horários têm mais movimento</li>
-              <li><strong>Serviços Mais Vendidos</strong></li>
+              <li><strong>Serviços Mais Vendidos</strong> e <strong>Produtos Mais Vendidos</strong></li>
               <li><strong>Despesas por Categoria / Subcategoria</strong></li>
-              <li><strong>Formas de Pagamento</strong> — Receita e Despesas</li>
+              <li><strong>Formas de Pagamento</strong> — da receita e das despesas</li>
             </ul>
 
             <div class="t-tip">💡 Puxe a tela pra baixo pra atualizar os dados.</div>
@@ -458,7 +609,7 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/dashboard/etapa3.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Gráficos de Evolução Financeira e Distribuição de Custos"
                 />
               </figure>
 
@@ -466,7 +617,7 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/dashboard/etapa4.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Gráficos de Atendimentos por Dia, Horários de Pico e Serviços Mais Vendidos"
                 />
               </figure>
 
@@ -485,7 +636,7 @@
                   class="video-play-btn"
                   type="button"
                   (click)="dashNavVid.play()"
-                  aria-label="Reproduzir vídeo"
+                  aria-label="Reproduzir vídeo: gráficos do Início"
                 >
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5v14l11-7z" />
@@ -493,6 +644,19 @@
                 </button>
               </figure>
             </div>
+
+            <h4 class="t-step-title">2.6 Exportar relatório em PDF</h4>
+            <ol class="t-list">
+              <li>Escolha o período que quer fechar (2.1).</li>
+              <li>
+                Toque no ícone de documento no topo do Início (<strong>"Exportar relatório em
+                PDF"</strong>).
+              </li>
+              <li>
+                O app gera o <strong>Fechamento de Caixa</strong> do período e abre o
+                compartilhamento — mande por WhatsApp, e-mail ou salve no celular.
+              </li>
+            </ol>
           </article>
         </section>
       }
@@ -508,7 +672,8 @@
               <span class="section-tag">GERENCIAR</span>
               <h2 class="t-section-title">Aba central de operações</h2>
               <p class="t-section-sub">
-                Cadastre e gerencie barbearia, clientes, atendimentos, serviços e despesas.
+                Cadastre e gerencie barbearia, equipe, clientes, atendimentos, serviços, produtos e
+                despesas, veja a auditoria e importe planilhas.
               </p>
             </div>
           </div>
@@ -520,16 +685,19 @@
               </div>
             </div>
             <p class="t-text">
-              No topo da tela aparecem <strong>5 sub-abas</strong> que mudam o que você está vendo.
+              No topo da tela aparecem <strong>8 sub-abas</strong>: Barbearia, Equipe, Clientes,
+              Atendimentos, Serviços, Produtos, Despesas e Auditoria. Toque nas setas (‹ ›) nas
+              pontas da barra pra ver as outras abas.
             </p>
-
-            <figure class="tutorial-media tutorial-media--phone">
-              <img
-                loading="lazy"
-                src="tutorial/screenshorts/barbearia/etapa1.svg"
-                alt="Tela de gerenciamento"
-              />
-            </figure>
+            <p class="t-text">
+              Nos ícones do topo você também acessa a <strong>importação de planilha</strong>
+              (nuvem, ver 3.8), a comunidade no WhatsApp, o tema, o tour da tela (?) e as
+              notificações (🔔).
+            </p>
+            <div class="t-tip">
+              💡 Nas listas, o botão <strong>"Selecionar"</strong> permite marcar vários itens e
+              excluir todos de uma vez.
+            </div>
           </article>
 
           <!-- 3.1 Barbearia -->
@@ -537,14 +705,13 @@
             <h3 class="t-card-title">3.1 Barbearia</h3>
             <div class="t-meta">
               <div class="t-meta-item">
-                <strong>Para que serve:</strong> Editar dados da barbearia e horários de
-                funcionamento.
+                <strong>Para que serve:</strong> Editar nome, telefone e endereço da barbearia.
               </div>
             </div>
 
             <h4 class="t-step-title">Editar dados</h4>
             <ol class="t-list">
-              <li>Toque em <strong>"Editar Barbearia"</strong>.</li>
+              <li>Na sub-aba "Barbearia", toque em <strong>"Editar Informações"</strong>.</li>
               <li>Atualize nome, telefone e endereço.</li>
               <li>Toque em <strong>"Salvar"</strong>.</li>
             </ol>
@@ -562,7 +729,7 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/barbearia/etapa1.svg"
-                  alt="Tela de gerenciamento"
+                  alt="Sub-aba Barbearia com nome, telefone, endereço e o botão Editar Informações"
                 />
               </figure>
 
@@ -589,9 +756,11 @@
 
             <h4 class="t-step-title">Cadastrar novo cliente</h4>
             <ol class="t-list">
-              <li>Na sub-aba "Clientes", toque no botão <strong>"+"</strong> (adicionar).</li>
+              <li>Na sub-aba "Clientes", toque em <strong>"+ Novo"</strong>.</li>
               <li>Preencha o nome (obrigatório).</li>
-              <li>Adicione telefone e e-mail se quiser.</li>
+              <li>
+                Se quiser, adicione e-mail, telefone, CPF, data de nascimento e endereço.
+              </li>
               <li>Toque em <strong>"Salvar"</strong>.</li>
             </ol>
 
@@ -618,7 +787,7 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/clientes/etapa1.svg"
-                  alt="Tela de gerenciamento"
+                  alt="Lista de clientes com busca e botões de editar e excluir"
                 />
               </figure>
 
@@ -626,7 +795,7 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/clientes/etapa2.svg"
-                  alt="Tela de gerenciamento"
+                  alt="Formulário Novo Cliente"
                 />
               </figure>
 
@@ -645,7 +814,7 @@
                   class="video-play-btn"
                   type="button"
                   (click)="clienteVid.play()"
-                  aria-label="Reproduzir vídeo"
+                  aria-label="Reproduzir vídeo: cadastrar cliente"
                 >
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5v14l11-7z" />
@@ -667,28 +836,63 @@
 
             <h4 class="t-step-title">Criar novo atendimento</h4>
             <ol class="t-list">
-              <li>Na sub-aba "Atendimentos", toque em <strong>"+"</strong> (adicionar).</li>
-              <li>Escolha o cliente — selecione um existente ou cadastre um novo na hora.</li>
+              <li>Na sub-aba "Atendimentos", toque em <strong>"+ Novo"</strong>.</li>
+              <li>
+                Escolha o cliente — um já cadastrado, um novo (<strong>"Criar Novo Cliente"</strong>)
+                ou "Nenhum (Agendamento Avulso)".
+              </li>
               <li>
                 Selecione os serviços (pode marcar mais de um — o total é calculado
                 automaticamente).
               </li>
-              <li>Defina data e hora.</li>
+              <li>Se vendeu algum produto, selecione em <strong>"Produtos"</strong>.</li>
+              <li>Defina data e hora. A duração e o desconto são opcionais.</li>
               <li>
-                Escolha a forma de pagamento: Dinheiro, Cartão de Crédito, Débito, PIX, Cheque ou
-                Transferência.
+                Escolha a forma de pagamento: Dinheiro, PIX, Cartão Débito, Cartão Crédito ou
+                <strong>Fiado</strong>.
               </li>
-              <li>Defina o status inicial: geralmente <strong>"AGENDADO"</strong>.</li>
-              <li>Toque em <strong>"Salvar"</strong>.</li>
+              <li>Em "Colaborador", escolha quem fez o atendimento.</li>
+              <li>Toque em <strong>"Criar Atendimento"</strong>.</li>
             </ol>
+            <div class="t-tip">
+              💡 Você não escolhe o status na criação: com data e hora no futuro, o atendimento
+              entra como <strong>Agendado</strong>; agora ou no passado, entra como
+              <strong>Concluído</strong>.
+            </div>
 
             <figure class="tutorial-media tutorial-media--phone">
               <img
                 loading="lazy"
                 src="tutorial/screenshorts/atendimentos/etapa1.svg"
-                alt="Tela de gerenciamento"
+                alt="Lista de atendimentos com cliente, data, serviços, profissional e total"
               />
             </figure>
+
+            <h4 class="t-step-title">Atendimento fiado</h4>
+            <p class="t-text">
+              Use <strong>Fiado</strong> quando o cliente for pagar depois. O fiado não entra na
+              receita nem no lucro até ser pago, mas a comissão do profissional conta normalmente.
+              Quando o cliente pagar, troque a forma de pagamento no atendimento ou toque em
+              "Recebido" no cartão <strong>Fiados</strong> do Início (ver 2.3).
+            </p>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/atendimentos/formas-pagamento.svg"
+                  alt="Lista de formas de pagamento: Dinheiro, PIX, Cartão Débito, Cartão Crédito e Fiado"
+                />
+              </figure>
+
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/atendimentos/fiado.svg"
+                  alt="Novo atendimento com pagamento Fiado e o aviso explicando como ele conta"
+                />
+              </figure>
+            </div>
 
             <h4 class="t-step-title">Mudar status do atendimento</h4>
             <ol class="t-list">
@@ -710,27 +914,28 @@
 
             <div class="t-warning">
               ⚠️ <strong>Importante:</strong> só atendimentos CONCLUÍDOS entram no faturamento e no
-              ranking.
+              ranking. Se o pagamento for fiado, o valor só entra na receita depois de pago.
             </div>
 
             <figure class="tutorial-media tutorial-media--phone">
               <img
                 loading="lazy"
                 src="tutorial/screenshorts/atendimentos/etapa2.svg"
-                alt="Tela de gerenciamento"
+                alt="Janela Alterar Status com as opções de status do atendimento"
               />
             </figure>
 
             <h4 class="t-step-title">Filtrar e ordenar atendimentos</h4>
             <ul class="t-bullets">
-              <li>
-                <strong>Filtro por status</strong> — mostre apenas confirmados, concluídos, etc.
-              </li>
-              <li>
-                <strong>Ordenar por</strong> — data, nome do cliente, valor ou status (toque no
-                cabeçalho).
-              </li>
               <li><strong>Buscar</strong> — digite o nome do cliente.</li>
+              <li>
+                <strong>Filtros</strong> — toque no ícone ao lado da busca pra mostrar só um status
+                ou só os atendimentos de um colaborador.
+              </li>
+              <li>
+                <strong>Ordenar por</strong> — Data, Cliente, Valor ou Status (toque de novo pra
+                inverter a ordem).
+              </li>
             </ul>
 
             <figure class="tutorial-media tutorial-media--phone" #atendFig>
@@ -748,7 +953,7 @@
                 class="video-play-btn"
                 type="button"
                 (click)="atendVid.play()"
-                aria-label="Reproduzir vídeo"
+                aria-label="Reproduzir vídeo: atendimentos"
               >
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M8 5v14l11-7z" />
@@ -769,25 +974,26 @@
 
             <h4 class="t-step-title">Cadastrar novo serviço</h4>
             <ol class="t-list">
-              <li>Na sub-aba "Serviços", toque em <strong>"Adicionar Serviço"</strong>.</li>
+              <li>Na sub-aba "Serviços", toque em <strong>"+ Novo"</strong>.</li>
               <li>Digite o nome (ex: "Corte Masculino").</li>
               <li>Adicione descrição se quiser.</li>
               <li>Informe o preço (ex: R$ 35,00).</li>
-              <li>Adicione a duração em minutos (ex: 30).</li>
-              <li>Escolha uma categoria se quiser organizar.</li>
+              <li>Informe a duração em minutos (ex: 30).</li>
+              <li>Escolha uma cor pra identificar o serviço.</li>
               <li>Toque em <strong>"Salvar"</strong>.</li>
             </ol>
 
-            <h4 class="t-step-title">Ativar/desativar serviço</h4>
+            <h4 class="t-step-title">Inativar/ativar serviço</h4>
             <p class="t-text">
-              Use o interruptor (toggle) ao lado do nome — útil quando você não oferece mais um
-              serviço mas não quer excluir o histórico.
+              Toque no ícone de olho ao lado do serviço — útil quando você não oferece mais um
+              serviço mas não quer excluir o histórico. Serviço inativo não aparece pra novos
+              atendimentos.
             </p>
 
             <h4 class="t-step-title">Editar / excluir</h4>
             <ul class="t-bullets">
-              <li>Toque no card pra editar.</li>
-              <li>Toque na lixeira pra excluir.</li>
+              <li>Toque no lápis (✏️) pra editar.</li>
+              <li>Toque na lixeira (🗑️) pra excluir.</li>
             </ul>
 
             <div class="media-row">
@@ -795,48 +1001,117 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/serviços/etapa1.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Lista de serviços com preço, duração e os botões de inativar, editar e excluir"
                 />
               </figure>
               <figure class="tutorial-media tutorial-media--phone">
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/serviços/etapa2.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Formulário Novo Serviço com nome, descrição, preço, duração e cor"
                 />
               </figure>
             </div>
           </article>
 
-          <!-- 3.5 Despesas -->
+          <!-- 3.5 Produtos -->
           <article class="t-card">
-            <h3 class="t-card-title">3.5 Despesas</h3>
+            <h3 class="t-card-title">3.5 Produtos</h3>
+            <div class="t-meta">
+              <div class="t-meta-item">
+                <strong>Para que serve:</strong> Cadastrar os produtos que você vende (pomada,
+                shampoo, óleo etc.) e controlar o estoque.
+              </div>
+            </div>
+
+            <h4 class="t-step-title">Cadastrar novo produto</h4>
+            <ol class="t-list">
+              <li>Na sub-aba "Produtos", toque em <strong>"+ Novo"</strong>.</li>
+              <li>Digite o nome do produto (obrigatório) e, se quiser, a descrição.</li>
+              <li>Informe o preço.</li>
+              <li>
+                Em <strong>Estoque</strong>, informe quantas unidades você tem. Deixe vazio se não
+                quiser controlar o estoque.
+              </li>
+              <li>Se quiser, informe o código de barras.</li>
+              <li>Toque em <strong>"Salvar"</strong>.</li>
+            </ol>
+            <div class="t-tip">
+              💡 Ao vender o produto num atendimento (campo "Produtos"), o estoque baixa sozinho. Na
+              lista você vê o estoque atual de cada um.
+            </div>
+
+            <h4 class="t-step-title">Inativar, editar e excluir</h4>
+            <ul class="t-bullets">
+              <li>Olho — inativa o produto (ele some dos novos atendimentos).</li>
+              <li>Lápis (✏️) — edita.</li>
+              <li>Lixeira (🗑️) — exclui.</li>
+            </ul>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/produtos/etapa1.svg"
+                  alt="Lista de produtos com preço e quantidade em estoque"
+                />
+              </figure>
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/produtos/etapa2.svg"
+                  alt="Formulário Novo Produto com nome, descrição, preço, estoque e código de barras"
+                />
+              </figure>
+            </div>
+          </article>
+
+          <!-- 3.6 Despesas -->
+          <article class="t-card">
+            <h3 class="t-card-title">3.6 Despesas</h3>
             <div class="t-meta">
               <div class="t-meta-item">
                 <strong>Para que serve:</strong> Registrar todos os gastos da barbearia (aluguel,
-                produtos, salários, contas, etc) — vão aparecer no Dashboard.
+                produtos, salários, contas etc.) e as retiradas do dono — tudo aparece no Início.
               </div>
             </div>
 
             <h4 class="t-step-title">Registrar nova despesa</h4>
             <ol class="t-list">
-              <li>Na sub-aba "Despesas", toque em <strong>"Adicionar Despesa"</strong>.</li>
-              <li>Digite a descrição (ex: "Aluguel de novembro").</li>
-              <li>Informe o valor.</li>
-              <li>Escolha a data do gasto.</li>
-              <li>Selecione a categoria (Aluguel, Suprimentos, Pessoal, Utilidades, etc).</li>
-              <li>Adicione subcategoria se quiser detalhar mais.</li>
-              <li>Escolha a forma de pagamento.</li>
-              <li>Adicione observações se necessário.</li>
+              <li>Na sub-aba "Despesas", toque em <strong>"+ Nova"</strong>.</li>
+              <li>
+                Escolha o <strong>tipo de lançamento</strong>:
+                <ul class="t-bullets t-bullets--inset">
+                  <li><strong>Despesa comum</strong> — gastos da barbearia</li>
+                  <li><strong>Pagamento do dono</strong> — o pró-labore que você se paga</li>
+                  <li>
+                    <strong>Retirada do dono</strong> — dinheiro que você tira do caixa (não conta
+                    como despesa nem reduz o lucro)
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Selecione a categoria e a subcategoria (ex.: Infraestrutura, Equipamentos, Produtos e
+                Insumos, Pessoal e Salários, Marketing e Divulgação).
+              </li>
+              <li>Digite a descrição (ex: "Aluguel mensal").</li>
+              <li>Informe o valor, a forma de pagamento e a data.</li>
+              <li>
+                Se quiser, preencha fornecedor, colaborador (pra vincular um vale ou gasto de alguém
+                da equipe), nota fiscal e tags.
+              </li>
               <li>Toque em <strong>"Salvar"</strong>.</li>
             </ol>
+            <div class="t-tip">
+              💡 Na lista, use a busca pra achar uma despesa pela descrição ou pelo fornecedor.
+            </div>
 
             <div class="media-row">
               <figure class="tutorial-media tutorial-media--phone">
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/despesas/etapa1.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Lista de despesas do mês com status pago ou pendente"
                 />
               </figure>
 
@@ -844,7 +1119,7 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/despesas/etapa2.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Formulário Nova Despesa com tipo de lançamento, categoria e subcategoria"
                 />
               </figure>
 
@@ -863,7 +1138,7 @@
                   class="video-play-btn"
                   type="button"
                   (click)="despesasVid.play()"
-                  aria-label="Reproduzir vídeo"
+                  aria-label="Reproduzir vídeo: registrar despesa"
                 >
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5v14l11-7z" />
@@ -872,11 +1147,285 @@
               </figure>
             </div>
           </article>
+
+          <!-- 3.7 Auditoria -->
+          <article class="t-card">
+            <h3 class="t-card-title">3.7 Auditoria</h3>
+            <div class="t-meta">
+              <div class="t-meta-item">
+                <strong>Para que serve:</strong> Ver quem criou, editou ou excluiu dados da
+                barbearia e quando — você ou alguém da equipe.
+              </div>
+              <div class="t-meta-item">
+                <strong>Como acessar:</strong> Gerenciar → sub-aba "Auditoria" (a última).
+              </div>
+            </div>
+
+            <ol class="t-list">
+              <li>
+                Use os filtros do topo: <strong>Área</strong> (Atendimentos, Clientes, Serviços,
+                Produtos…), <strong>Pessoa</strong> (você ou um colaborador) e
+                <strong>Período</strong> (Hoje, 7, 30 ou 90 dias).
+              </li>
+              <li>
+                Cada registro mostra quem fez, o que foi feito (criado, editado, excluído), o item e
+                o horário.
+              </li>
+              <li>Toque num registro pra ver os campos que mudaram.</li>
+            </ol>
+            <div class="t-tip">
+              💡 Dados pessoais e textos livres (como telefone e descrição) aparecem como
+              <strong>[protegido]</strong>. Os registros ficam guardados por 90 dias.
+            </div>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/auditoria/etapa1.svg"
+                  alt="Auditoria com filtros de área, pessoa e período e os registros do dono e dos colaboradores"
+                />
+              </figure>
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/auditoria/etapa2.svg"
+                  alt="Registro da auditoria aberto mostrando os campos do produto criado"
+                />
+              </figure>
+            </div>
+          </article>
+
+          <!-- 3.8 Importar planilha -->
+          <article class="t-card">
+            <h3 class="t-card-title">3.8 Importar planilha</h3>
+            <div class="t-meta">
+              <div class="t-meta-item">
+                <strong>Para que serve:</strong> Trazer pro app os serviços, clientes e atendimentos
+                que você anotava no caderno ou numa planilha.
+              </div>
+              <div class="t-meta-item">
+                <strong>Como acessar:</strong> Gerenciar → ícone de nuvem no topo ("Importar
+                planilha"). Só o dono da barbearia pode importar.
+              </div>
+            </div>
+
+            <ol class="t-list">
+              <li>
+                Escolha o que quer importar: <strong>Serviços</strong>, <strong>Clientes</strong> ou
+                <strong>Atendimentos</strong>. Importe os serviços antes dos atendimentos.
+              </li>
+              <li>
+                Toque em <strong>"Baixar planilha modelo"</strong> e abra no Excel, Google Planilhas
+                ou no app de planilhas do celular.
+              </li>
+              <li>
+                Preencha uma linha por registro. Só as colunas marcadas com * são obrigatórias. Use
+                datas como DD/MM/AAAA e preços como 35,00.
+              </li>
+              <li>Salve o arquivo no formato <strong>CSV</strong> ("Salvar como" ou "Exportar").</li>
+              <li>Volte ao app e toque em <strong>"Selecionar arquivo CSV"</strong>.</li>
+              <li>
+                Na tela de análise, corrija as linhas destacadas em vermelho e toque em
+                <strong>"Importar válidos"</strong>.
+              </li>
+            </ol>
+            <div class="t-tip">
+              💡 Clientes e serviços duplicados são ignorados. Nos atendimentos, escreva o nome do
+              serviço exatamente como está cadastrado. O ícone "?" da tela abre a ajuda da
+              importação.
+            </div>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/importar/etapa1.svg"
+                  alt="Importar planilha: escolha entre Serviços, Clientes e Atendimentos"
+                />
+              </figure>
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/importar/etapa2.svg"
+                  alt="Importar Clientes com os botões Baixar planilha modelo e Selecionar arquivo CSV"
+                />
+              </figure>
+            </div>
+          </article>
         </section>
       }
 
       <!-- ============================================= -->
-      <!-- 4. RANKING                                   -->
+      <!-- 4. EQUIPE                                    -->
+      <!-- ============================================= -->
+      @if (activeSection() === 'equipe') {
+        <section class="t-section animate-fade-in">
+          <div class="t-section-head">
+            <span class="t-section-num">04</span>
+            <div>
+              <span class="section-tag">EQUIPE</span>
+              <h2 class="t-section-title">Colaboradores, pagamentos e acesso</h2>
+              <p class="t-section-sub">
+                Cadastre quem trabalha com você, defina salário ou comissão e escolha o que cada um
+                pode ver no app.
+              </p>
+            </div>
+          </div>
+
+          <!-- 4.1 -->
+          <article class="t-card">
+            <h3 class="t-card-title">4.1 Cadastrar um colaborador</h3>
+            <div class="t-meta">
+              <div class="t-meta-item">
+                <strong>Como acessar:</strong> Gerenciar → sub-aba "Equipe" (ou "Gerenciar equipe"
+                na aba Equipe do Início).
+              </div>
+            </div>
+
+            <p class="t-text">
+              No topo da lista aparece quantas vagas do seu plano estão ocupadas (ex.: "2 de 3
+              colaboradores ativos · Plano Mensal").
+            </p>
+            <ol class="t-list">
+              <li>Toque em <strong>"+ Novo"</strong>.</li>
+              <li>
+                <strong>Dados</strong> — nome (obrigatório), e-mail (só se ele for usar o app),
+                telefone e cargo.
+              </li>
+              <li>
+                <strong>Pagamento</strong> — escolha a remuneração: <strong>Salário fixo</strong>,
+                <strong>Comissão</strong> (% sobre serviços e % sobre produtos) ou
+                <strong>Misto</strong>, e o dia do pagamento.
+              </li>
+              <li>
+                <strong>Acesso</strong> — ligue "Dar acesso ao app" se ele for usar o AnotaCorts.
+                Escolha um modelo rápido (Barbeiro, Recepção, Gerente ou Somente painel) ou ajuste as
+                permissões por área.
+              </li>
+              <li>Toque em <strong>"Salvar"</strong>.</li>
+            </ol>
+            <div class="t-tip">
+              💡 A comissão é calculada sobre os atendimentos <strong>concluídos</strong> do
+              colaborador. No dia do pagamento, o fechamento do mês anterior vira uma despesa
+              "Comissão" automaticamente.
+            </div>
+            <div class="t-success">
+              ✅ Com acesso ao app, o colaborador recebe um convite por e-mail e entra com o próprio
+              login.
+            </div>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/equipe/etapa1.svg"
+                  alt="Sub-aba Equipe com o dono, os colaboradores e as vagas ocupadas do plano"
+                />
+              </figure>
+
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/equipe/etapa2.svg"
+                  alt="Aba Pagamento do colaborador com Salário fixo, Comissão ou Misto e o dia do pagamento"
+                />
+              </figure>
+
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/equipe/etapa3.svg"
+                  alt="Aba Acesso com Dar acesso ao app, modelos rápidos e permissões por área"
+                />
+              </figure>
+
+              <figure class="tutorial-media tutorial-media--phone" #equipeFig>
+                <video
+                  #equipeVid
+                  src="tutorial/screenshorts/equipe/equipe-video.mp4"
+                  preload="metadata"
+                  playsinline
+                  (click)="equipeVid.paused ? equipeVid.play() : equipeVid.pause()"
+                  (play)="equipeFig.classList.add('is-playing')"
+                  (pause)="equipeFig.classList.remove('is-playing')"
+                  (ended)="equipeFig.classList.remove('is-playing')"
+                ></video>
+                <button
+                  class="video-play-btn"
+                  type="button"
+                  (click)="equipeVid.play()"
+                  aria-label="Reproduzir vídeo: cadastrar colaborador"
+                >
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </button>
+              </figure>
+            </div>
+          </article>
+
+          <!-- 4.2 -->
+          <article class="t-card">
+            <h3 class="t-card-title">4.2 Ações de cada colaborador</h3>
+            <p class="t-text">No cartão de cada colaborador você tem:</p>
+            <ul class="t-bullets">
+              <li><strong>Pausar</strong> — suspende o colaborador e libera a vaga do plano.</li>
+              <li>
+                <strong>Lançar vale</strong> — registra um adiantamento, que é descontado do valor a
+                pagar.
+              </li>
+              <li><strong>Editar</strong> — muda dados, pagamento ou acesso.</li>
+              <li>
+                <strong>Encerrar</strong> — tira o colaborador da equipe. O cadastro fica guardado e
+                pode ser restaurado depois.
+              </li>
+            </ul>
+            <p class="t-text">
+              No seu próprio cartão ("Você"), toque em <strong>"Meu pagamento"</strong> pra
+              configurar o seu pró-labore.
+            </p>
+            <div class="t-warning">
+              ⚠️ <strong>Limite do plano:</strong> cada plano tem um número de vagas. Com o limite
+              atingido, pause ou encerre alguém pra liberar uma vaga.
+            </div>
+          </article>
+
+          <!-- 4.3 -->
+          <article class="t-card">
+            <h3 class="t-card-title">4.3 O que o colaborador vê</h3>
+            <p class="t-text">
+              Quem entra como colaborador vê o <strong>Meu Painel</strong>: a comissão ou o salário
+              do mês, vales, despesas, o valor a receber e os próprios atendimentos. Em
+              <strong>Gerenciar</strong>, aparecem só as abas que você liberou na aba Acesso.
+            </p>
+            <div class="t-tip">
+              💡 Pra acompanhar a equipe toda e o que falta pagar, use a aba
+              <strong>Equipe</strong> do Início (ver 2.4).
+            </div>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/equipe/colaborador.svg"
+                  alt="Meu Painel do colaborador com comissão, vales, valor a receber e os atendimentos do mês"
+                />
+              </figure>
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/equipe/colaborador-gerenciar.svg"
+                  alt="Gerenciar visto pelo colaborador, só com as abas liberadas"
+                />
+              </figure>
+            </div>
+          </article>
+        </section>
+      }
+
+      <!-- ============================================= -->
+      <!-- RANKING (oculto: fora de `sections`; renumerar ao reativar) -->
       <!-- ============================================= -->
       @if (activeSection() === 'ranking') {
         <section class="t-section animate-fade-in">
@@ -1005,7 +1554,7 @@
               <span class="section-tag">PERFIL</span>
               <h2 class="t-section-title">Seus dados e configurações</h2>
               <p class="t-section-sub">
-                Edite seus dados, gerencie assinatura, mude senha e veja políticas.
+                Edite seus dados, ajuste o fuso, gerencie assinatura e cartões e veja as políticas.
               </p>
             </div>
           </div>
@@ -1019,7 +1568,7 @@
 
             <h4 class="t-step-title">5.1 Editar dados pessoais</h4>
             <ol class="t-list">
-              <li>Toque em <strong>"Editar perfil"</strong>.</li>
+              <li>Toque em <strong>"Editar Perfil"</strong>.</li>
               <li>Atualize: nome, e-mail, telefone, CPF, data de nascimento, endereço.</li>
               <li>Se mudar o CEP, o endereço é preenchido automaticamente.</li>
               <li>
@@ -1027,25 +1576,35 @@
                 descartar.
               </li>
             </ol>
+            <div class="t-tip">
+              💡 <strong>Fuso horário:</strong> a bandeira no canto da sua foto mostra o fuso da
+              barbearia, usado nos dias e meses do app. Toque nela pra trocar o país e o fuso (só o
+              dono pode trocar).
+            </div>
 
             <figure class="tutorial-media tutorial-media--phone">
               <img
                 loading="lazy"
                 src="tutorial/screenshorts/perfil/etapa1.svg"
-                alt="Tela de cadastro - etapa 3"
+                alt="Perfil com a foto, a bandeira do fuso no canto, o botão Editar Perfil e as informações pessoais"
               />
             </figure>
 
             <h4 class="t-step-title">5.2 Atalhos do perfil</h4>
-            <p class="t-text">A partir da tela de perfil, você acessa:</p>
+            <p class="t-text">Rolando a tela de perfil, você acessa:</p>
             <ul class="t-bullets">
-              <li><strong>Assinatura</strong> — gerenciar seu plano (ver seção 6)</li>
-              <li><strong>Notificações</strong> — ver mensagens recebidas (ver seção 7)</li>
-              <li><strong>Alterar senha</strong> — mudar a senha atual</li>
-              <li><strong>Privacidade</strong> — política de privacidade do app</li>
-              <li><strong>Termos de Serviço</strong> — termos de uso</li>
-              <li><strong>Suporte</strong> — falar com a equipe AnotaCorts</li>
-              <li><strong>Informações</strong> — versão do app e dados da empresa</li>
+              <li><strong>Notificações</strong> — histórico de notificações (ver seção 7)</li>
+              <li><strong>Privacidade</strong> — senha e segurança</li>
+              <li><strong>Ajuda e Suporte</strong> — perguntas frequentes e contato</li>
+              <li><strong>Rever tutorial</strong> — refaz o tour guiado pelo app (ver 1.4)</li>
+              <li>
+                <strong>Lembretes da equipe</strong> — receber também os avisos de "Corte Próximo" e
+                "Agendamento Atrasado" dos atendimentos dos colaboradores
+              </li>
+              <li><strong>Grupo do WhatsApp</strong> — comunidade oficial do AnotaCorts</li>
+              <li><strong>Termos de Uso</strong> e <strong>Política de Privacidade</strong></li>
+              <li><strong>Gerenciar Assinatura</strong> — plano e pagamentos (ver seção 6)</li>
+              <li><strong>Meus Cartões</strong> — cartões salvos (ver seção 6)</li>
               <li><strong>Excluir Conta</strong> — solicitar exclusão definitiva</li>
             </ul>
 
@@ -1053,7 +1612,7 @@
               <img
                 loading="lazy"
                 src="tutorial/screenshorts/perfil/etapa2.svg"
-                alt="Tela de cadastro - etapa 3"
+                alt="Configurações do perfil: Notificações, Privacidade, Ajuda e Suporte, Rever tutorial e Lembretes da equipe"
               />
             </figure>
 
@@ -1105,14 +1664,14 @@
             <h4 class="t-step-title">5.5 Sair (Logout)</h4>
             <ol class="t-list">
               <li>Em Perfil, role até o final.</li>
-              <li>Toque em <strong>"Sair"</strong>.</li>
+              <li>Toque em <strong>"Sair da Conta"</strong> e confirme.</li>
             </ol>
 
             <figure class="tutorial-media tutorial-media--phone">
               <img
                 loading="lazy"
                 src="tutorial/screenshorts/perfil/etapa3.svg"
-                alt="Tela de cadastro - etapa 3"
+                alt="Final do perfil com Legal, Assinatura, Excluir Conta e o botão Sair da Conta"
               />
             </figure>
           </article>
@@ -1130,53 +1689,150 @@
               <span class="section-tag">ASSINATURA</span>
               <h2 class="t-section-title">Plano, pagamentos e cartões</h2>
               <p class="t-section-sub">
-                Gerencie seu plano AnotaCorts, métodos de pagamento e veja histórico de cobranças.
+                Assine com PIX ou cartão, gerencie seus cartões e o método de pagamento e veja o
+                histórico de cobranças.
               </p>
             </div>
           </div>
 
           <article class="t-card">
             <div class="t-meta">
-              <div class="t-meta-item"><strong>Como acessar:</strong> Perfil → Assinatura.</div>
+              <div class="t-meta-item">
+                <strong>Como acessar:</strong> Perfil → Gerenciar Assinatura.
+              </div>
             </div>
 
             <h4 class="t-step-title">6.1 Assinar um plano</h4>
             <ol class="t-list">
-              <li>Veja os planos disponíveis com nome, preço e benefícios.</li>
-              <li>Escolha o que quer e toque em <strong>"Assinar"</strong>.</li>
-              <li>Confirme os dados no modal de confirmação.</li>
-              <li><strong>No iPhone:</strong> o pagamento é feito pela App Store (Apple).</li>
               <li>
-                <strong>Outros casos:</strong> você é direcionado pra forma de pagamento (cartão ou
-                PIX).
+                No topo você vê o plano atual (por exemplo, o Teste Grátis), o valor pago e o
+                vencimento. Toque em "Benefícios do Plano Pro" pra ver tudo o que está incluído.
               </li>
-              <li>Após confirmação, aparece a mensagem de sucesso.</li>
+              <li>
+                Em <strong>"Selecione um Plano"</strong>, compare os planos (preço e quantos
+                colaboradores cada um permite).
+              </li>
+              <li>
+                No plano escolhido, toque em <strong>"PIX"</strong> ou em
+                <strong>"Cartão"</strong>.
+              </li>
+              <li>
+                Na <strong>Confirmação de Assinatura</strong>, marque "Li e concordo com a Política de
+                Privacidade e os Termos de Uso" e toque em <strong>"Confirmar"</strong>.
+              </li>
+              <li>Siga o pagamento escolhido (veja 6.2 pro cartão).</li>
+            </ol>
+            <div class="t-tip">
+              💡 Assinando durante o teste grátis, os anúncios somem na hora. O teste termina quando
+              o pagamento é confirmado. <strong>No iPhone</strong>, a assinatura é feita pela App
+              Store.
+            </div>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/assinatura/planos.svg"
+                  alt="Assinatura com o plano atual em teste grátis e os botões PIX e Cartão de cada plano"
+                />
+              </figure>
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/assinatura/termos.svg"
+                  alt="Confirmação de Assinatura com o aviso dos 7 dias e o aceite dos termos"
+                />
+              </figure>
+            </div>
+
+            <h4 class="t-step-title">6.2 Pagar com cartão</h4>
+            <ol class="t-list">
+              <li>Depois de confirmar, abre a janela <strong>"Pagar com Cartão"</strong>.</li>
+              <li>
+                Escolha um dos cartões salvos e toque em <strong>"Assinar com este cartão"</strong>.
+              </li>
+              <li>
+                Sem cartão salvo? Toque em <strong>"Cadastrar novo cartão"</strong> (veja 6.3).
+              </li>
             </ol>
 
             <figure class="tutorial-media tutorial-media--phone">
               <img
                 loading="lazy"
-                src="tutorial/screenshorts/assinatura/etapa1.svg"
-                alt="Tela de cadastro - etapa 3"
+                src="tutorial/screenshorts/assinatura/cartao.svg"
+                alt="Janela Pagar com Cartão com os cartões salvos e o botão Assinar com este cartão"
               />
             </figure>
 
-            <h4 class="t-step-title">6.2 Ver histórico de pagamentos</h4>
-            <p class="t-text">
-              Role pra baixo na tela de Assinatura — você vê data, valor, status e forma de
-              pagamento de cada cobrança.
-            </p>
-
-            <h4 class="t-step-title">6.3 Gerenciar cartões - (Em Breve...)</h4>
+            <h4 class="t-step-title">6.3 Meus Cartões</h4>
+            <div class="t-meta">
+              <div class="t-meta-item"><strong>Como acessar:</strong> Perfil → Meus Cartões.</div>
+            </div>
             <ol class="t-list">
-              <li>Toque em <strong>"Gerenciar cartões"</strong>.</li>
+              <li>Veja os cartões salvos (bandeira, final do número, titular e validade).</li>
               <li>
-                Pra adicionar: <strong>"+ Novo cartão"</strong> → preencha número, nome, validade e
-                CVV.
+                Pra adicionar: toque em <strong>"Adicionar Novo Cartão"</strong> e preencha titular,
+                número do cartão, mês, ano e CVV, além do CPF, e-mail, telefone, CEP e número do
+                endereço do titular. Toque em <strong>"Salvar"</strong>.
               </li>
-              <li>Pra remover: toque no cartão e em <strong>"Excluir"</strong>.</li>
-              <li>Defina um cartão padrão pras renovações.</li>
+              <li>Pra remover: toque na lixeira (🗑️) ao lado do cartão.</li>
             </ol>
+            <div class="t-tip">
+              🔒 Os dados do cartão são tokenizados pelo Asaas: o número completo não fica guardado
+              nos servidores do AnotaCorts.
+            </div>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/assinatura/cartoes.svg"
+                  alt="Meus Cartões com dois cartões salvos e o botão Adicionar Novo Cartão"
+                />
+              </figure>
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/assinatura/cartoes-novo.svg"
+                  alt="Formulário Adicionar Cartão com titular, número, validade e CVV"
+                />
+              </figure>
+            </div>
+
+            <h4 class="t-step-title">6.4 Atualizar método de pagamento</h4>
+            <ol class="t-list">
+              <li>
+                Com a assinatura ativa, toque em <strong>"Atualizar Método de Pagamento"</strong>.
+              </li>
+              <li>
+                Escolha <strong>Cartão de Crédito</strong> (e selecione o cartão) ou
+                <strong>PIX</strong>.
+              </li>
+              <li>Toque em <strong>"Atualizar Método de Pagamento"</strong> pra confirmar.</li>
+            </ol>
+
+            <div class="media-row">
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/assinatura/ativa.svg"
+                  alt="Assinatura ativa com Cancelar Assinatura, Atualizar Método de Pagamento e o histórico de pagamentos"
+                />
+              </figure>
+              <figure class="tutorial-media tutorial-media--phone">
+                <img
+                  loading="lazy"
+                  src="tutorial/screenshorts/assinatura/metodo.svg"
+                  alt="Atualizar Método de Pagamento com Cartão de Crédito selecionado e a lista de cartões"
+                />
+              </figure>
+            </div>
+
+            <h4 class="t-step-title">6.5 Ver histórico de pagamentos</h4>
+            <p class="t-text">
+              Role pra baixo na tela de Assinatura — em "Histórico de Pagamentos" você vê a data, o
+              valor e o status de cada cobrança. Toque numa cobrança pra ver os detalhes.
+            </p>
 
             <!-- <div class="media-placeholder media-placeholder--print">
               <div class="media-icon">
@@ -1199,11 +1855,14 @@
               <span class="media-label">tela de cartões salvos</span>
             </div> -->
 
-            <h4 class="t-step-title">6.4 Cancelar assinatura</h4>
+            <h4 class="t-step-title">6.6 Cancelar assinatura</h4>
             <ol class="t-list">
-              <li>Em Assinatura, toque em <strong>"Cancelar assinatura"</strong>.</li>
+              <li>Em Gerenciar Assinatura, toque em <strong>"Cancelar Assinatura"</strong>.</li>
               <li>Confirme a operação.</li>
-              <li>Você continua com acesso até o fim do período pago.</li>
+              <li>
+                Dentro do prazo legal de 7 dias, o reembolso é solicitado (se o pagamento for
+                elegível). Sem reembolso, você continua com acesso até o vencimento do período pago.
+              </li>
             </ol>
 
             <figure class="tutorial-media tutorial-media--phone" #assinaturaFig>
@@ -1221,7 +1880,7 @@
                 class="video-play-btn"
                 type="button"
                 (click)="assinaturaVid.play()"
-                aria-label="Reproduzir vídeo"
+                aria-label="Reproduzir vídeo: cancelar assinatura"
               >
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M8 5v14l11-7z" />
@@ -1258,20 +1917,25 @@
 
             <h4 class="t-step-title">Ações disponíveis</h4>
             <ul class="t-bullets">
+              <li><strong>Todas / Não lidas</strong> — abas no topo pra filtrar a lista.</li>
               <li><strong>Toque numa notificação</strong> — marca como lida.</li>
               <li><strong>Pressione e segure</strong> — entra no modo de seleção múltipla.</li>
               <li><strong>Selecionar várias</strong> — marque as que quiser.</li>
-              <li><strong>Marcar como lidas</strong> — botão no topo.</li>
+              <li><strong>Marcar todas como lidas</strong> — botão no topo.</li>
               <li><strong>Excluir selecionadas</strong> — ícone de lixeira.</li>
-              <li><strong>Selecionar todas / Desmarcar todas</strong> — atalhos no topo.</li>
+              <li><strong>Selecionar todas</strong> — atalho no topo, no modo de seleção.</li>
             </ul>
+            <div class="t-tip">
+              💡 Dono de barbearia com equipe: em <strong>Perfil → Lembretes da equipe</strong> você
+              escolhe receber também os avisos dos atendimentos dos colaboradores.
+            </div>
 
             <div class="media-row">
               <figure class="tutorial-media tutorial-media--phone">
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/notificacoes/etapa1.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Lista de notificações com as abas Todas e Não lidas"
                 />
               </figure>
 
@@ -1279,7 +1943,7 @@
                 <img
                   loading="lazy"
                   src="tutorial/screenshorts/notificacoes/etapa2.svg"
-                  alt="Tela de cadastro - etapa 3"
+                  alt="Notificações no modo de seleção, com três itens marcados"
                 />
               </figure>
             </div>
@@ -1307,7 +1971,7 @@
             <ol class="t-list">
               <li>
                 Toque no ícone de <strong>sol/lua</strong> no canto superior das telas principais
-                (Dashboard, Gerenciar, Perfil, Ranking).
+                (Início, Gerenciar, Ranking e Perfil).
               </li>
               <li>A preferência é salva automaticamente.</li>
             </ol>
@@ -1327,7 +1991,7 @@
                 class="video-play-btn"
                 type="button"
                 (click)="temaVid.play()"
-                aria-label="Reproduzir vídeo"
+                aria-label="Reproduzir vídeo: trocar o tema"
               >
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M8 5v14l11-7z" />
@@ -1354,10 +2018,56 @@
 
           <div class="faq-list">
             <details class="faq-item">
-              <summary>Por que meu atendimento não aparece no Dashboard?</summary>
+              <summary>Por que meu atendimento não aparece no Início?</summary>
               <p>
                 Apenas atendimentos com status <strong>CONCLUÍDO</strong> entram no faturamento e
-                nos gráficos.
+                nos gráficos. Se o pagamento for <strong>Fiado</strong>, o valor só entra na receita
+                depois que o cliente pagar.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Como registro um atendimento fiado e depois dou baixa?</summary>
+              <p>
+                Ao criar o atendimento, escolha a forma de pagamento <strong>Fiado</strong>. Quando o
+                cliente pagar, toque no cartão <strong>Fiados</strong> do Início, toque em
+                "Recebido" e escolha como ele pagou — ou troque a forma de pagamento no próprio
+                atendimento.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Quantos colaboradores posso cadastrar?</summary>
+              <p>
+                Depende do plano — o limite aparece em cada plano, em
+                <strong>Perfil → Gerenciar Assinatura</strong>, e no topo da sub-aba Equipe. Com o
+                limite atingido, pause ou encerre um colaborador pra liberar a vaga.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>O colaborador precisa de conta própria?</summary>
+              <p>
+                Só se ele for usar o app. Informe o e-mail dele e ligue "Dar acesso ao app" na aba
+                Acesso: ele recebe um convite por e-mail e entra com o próprio login, vendo só o que
+                você liberou.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Como mando o fechamento do mês pro meu contador?</summary>
+              <p>
+                No Início, escolha o período e toque no ícone de documento
+                (<strong>"Exportar relatório em PDF"</strong>). O app gera o Fechamento de Caixa e
+                abre o compartilhamento.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Tenho tudo num caderno ou planilha. Preciso digitar de novo?</summary>
+              <p>
+                Não. Em <strong>Gerenciar → Importar planilha</strong> (ícone de nuvem), baixe o
+                modelo, preencha e envie o arquivo CSV com seus serviços, clientes e atendimentos.
               </p>
             </details>
 
@@ -1365,7 +2075,8 @@
               <summary>Como entro no Ranking?</summary>
               <p>
                 Cada atendimento concluído conta um ponto pra você. Quanto mais cortes concluídos,
-                melhor sua posição.
+                melhor sua posição. A contagem zera todo mês, e quem fecha o mês no top 3 ganha uma
+                medalha de ouro, prata ou bronze.
               </p>
             </details>
 
@@ -1398,9 +2109,9 @@
             <details class="faq-item">
               <summary>Meu cartão foi recusado, e agora?</summary>
               <p>
-                Verifique limite e dados em
-                <strong>Perfil → Assinatura → Gerenciar cartões</strong>. Se persistir, fale com seu
-                banco ou tente outro cartão.
+                Verifique limite e dados em <strong>Perfil → Meus Cartões</strong>. Se persistir,
+                fale com seu banco, cadastre outro cartão ou troque pra PIX em
+                <strong>Gerenciar Assinatura → Atualizar Método de Pagamento</strong>.
               </p>
             </details>
 
@@ -1460,7 +2171,13 @@
 
           <article class="t-card t-card--cta">
             <p class="t-text">
-              Em <strong>Perfil → Suporte</strong>, você encontra os contatos da nossa equipe.
+              Em <strong>Perfil → Ajuda e Suporte</strong>, você encontra as perguntas frequentes e
+              os contatos da nossa equipe.
+            </p>
+            <p class="t-text">
+              Quer trocar ideia com outros barbeiros e receber novidades? Entre no
+              <strong>Grupo do WhatsApp</strong> (Perfil → Grupo do WhatsApp ou o ícone do WhatsApp
+              no topo das telas principais).
             </p>
 
             <!-- <div class="media-placeholder media-placeholder--video">
