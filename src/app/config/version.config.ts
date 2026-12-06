@@ -8,7 +8,7 @@ export interface AppVersion {
 }
 
 export const APP_VERSION: AppVersion = {
-  version: '2.3.0',
-  releaseDate: '06/11/2026 às 09:48',
+  version: '2.4.0',
+  releaseDate: '06/12/2026 às 01:09',
   environment: 'production',
 };
