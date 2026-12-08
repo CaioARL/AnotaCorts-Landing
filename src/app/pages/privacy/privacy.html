@@ -255,15 +255,24 @@
           <h3>Colaboradores Encerrados</h3>
           <ul>
             <li>
-              O cadastro de um colaborador encerrado (nome, e-mail, telefone, cargo, salário,
-              comissão e permissões) fica guardado enquanto a conta da barbearia existir, para poder
-              ser restaurado. Esse cadastro fica sob controle do dono da barbearia
+              Ao encerrar o vínculo, o e-mail, o telefone, as permissões e os dados de convite e de
+              conta vinculada são apagados do cadastro
             </li>
             <li>
-              O dono pode excluir o cadastro definitivamente a qualquer momento; as despesas e os
-              atendimentos ligados a ele continuam, mas sem exibir o nome pelo vínculo
+              Ficam o nome, o cargo, a remuneração (salário e comissão) e a data do encerramento,
+              para manter o histórico de atendimentos, comissões e despesas da barbearia e permitir
+              restaurar o cadastro. Do e-mail fica apenas um resumo criptográfico (hash), que não
+              guarda o endereço e serve para reconhecer a mesma pessoa se ela for cadastrada de novo
             </li>
-            <li>O colaborador pode pedir a exclusão à barbearia ou ao suporte do Anota Corts</li>
+            <li>
+              Esse cadastro fica sob controle do dono da barbearia enquanto a conta da barbearia
+              existir
+            </li>
+            <li>
+              O colaborador pode pedir a exclusão à barbearia ou ao suporte do Anota Corts. A
+              exclusão definitiva é feita pelo suporte; as despesas e os atendimentos ligados ao
+              cadastro continuam, mas sem exibir o nome pelo vínculo
+            </li>
             <li>Esses cadastros também são apagados com a exclusão da conta do dono</li>
           </ul>
 
