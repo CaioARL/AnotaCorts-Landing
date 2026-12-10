@@ -388,6 +388,7 @@
                 type="date"
                 class="date-input"
                 [value]="startDate()"
+                [min]="startMin()"
                 [max]="endDate() || today"
                 (change)="onStartDateChange($event)"
                 aria-label="Data inicial"
@@ -398,20 +399,29 @@
                 class="date-input"
                 [value]="endDate()"
                 [min]="startDate()"
-                [max]="today"
+                [max]="endMax()"
                 (change)="onEndDateChange($event)"
                 aria-label="Data final"
               />
               <button
                 class="btn-apply"
                 (click)="applyCustomRange()"
-                [disabled]="!startDate() || !endDate()"
+                [disabled]="!startDate() || !endDate() || !!rangeProblem()"
               >
                 {{ t.growth.apply }}
               </button>
             </div>
+            @if (rangeProblem()) {
+              <p class="range-note error" role="alert">{{ rangeProblemText() }}</p>
+            } @else {
+              <p class="range-note">{{ t.growth.rangeHint }}</p>
+            }
           }
         </div>
+
+        @if (growthError()) {
+          <p class="range-note error growth-load-error" role="alert">{{ t.growth.loadError }}</p>
+        }
 
         <div class="growth-overview">
           <div class="growth-kpi-grid">

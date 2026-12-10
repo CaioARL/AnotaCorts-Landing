@@ -10,6 +10,14 @@ import { COPY } from '../../config/copy';
 import { GrowthParams, LandingMetrics, MetricsService } from '../../services/metrics.service';
 import { Navbar } from '../../shared/navbar/navbar';
 import { Footer } from '../../shared/footer/footer';
+import {
+  addDays,
+  dailyRangeProblem,
+  earliestStart,
+  latestEnd,
+  rangeLengthDays,
+  todayInSaoPaulo,
+} from './daily-range';
 
 interface EstadoRow {
   uf: string;
@@ -101,6 +109,25 @@ export class Metrics implements OnInit {
 
   /** Indica carregamento parcial (apenas o gráfico de crescimento, sem ocultar a página inteira). */
   readonly growthLoading = signal<boolean>(false);
+  /** A API recusou ou falhou ao trocar o período do gráfico: o gráfico mostrado é o anterior. */
+  readonly growthError = signal<boolean>(false);
+
+  /** O que a API recusaria no intervalo escolhido (até 90 dias, em ordem, sem datas futuras). */
+  readonly rangeProblem = computed(() =>
+    dailyRangeProblem(this.startDate(), this.endDate(), this.today),
+  );
+  readonly rangeProblemText = computed(() => {
+    const problem = this.rangeProblem();
+    if (!problem) return '';
+    if (problem === 'TOO_LONG') {
+      const days = rangeLengthDays(this.startDate(), this.endDate());
+      return `${this.t.growth.rangeErrors.TOO_LONG} O escolhido tem ${days}.`;
+    }
+    return this.t.growth.rangeErrors[problem];
+  });
+  /** Limites dos seletores: o navegador já não deixa escolher um intervalo maior que 90 dias. */
+  readonly startMin = computed(() => earliestStart(this.endDate() || this.today));
+  readonly endMax = computed(() => latestEnd(this.startDate(), this.today));
 
   /** Rótulo do pico no resumo: "pico mensal" ou "pico diário" conforme granularidade. */
   readonly peakLabel = computed<string>(() =>
@@ -120,8 +147,9 @@ export class Metrics implements OnInit {
     return 'Janela móvel dos últimos 12 meses';
   });
 
+  /** Hoje em São Paulo, o mesmo dia que a API usa para recusar datas futuras. */
   get today(): string {
-    return new Date().toISOString().split('T')[0];
+    return todayInSaoPaulo();
   }
 
   /** Valores exibidos nos contadores (animados de 0 até o alvo). */
@@ -278,6 +306,7 @@ export class Metrics implements OnInit {
   fetchMetrics(granularitySwitch = false): void {
     if (granularitySwitch) {
       this.growthLoading.set(true);
+      this.growthError.set(false);
     } else {
       this.loading.set(true);
       this.error.set(false);
@@ -309,7 +338,9 @@ export class Metrics implements OnInit {
         error: (err) => {
           console.error('Erro ao buscar métricas da plataforma:', err);
           this.growthLoading.set(false);
-          if (!granularitySwitch) {
+          if (granularitySwitch) {
+            this.growthError.set(true);
+          } else {
             this.error.set(true);
           }
           this.loading.set(false);
@@ -331,7 +362,7 @@ export class Metrics implements OnInit {
 
   /** Aplica o intervalo personalizado e recarrega apenas o gráfico de crescimento. */
   applyCustomRange(): void {
-    if (this.startDate() && this.endDate()) {
+    if (this.startDate() && this.endDate() && !this.rangeProblem()) {
       this.fetchMetrics(true);
     }
   }
@@ -405,11 +436,8 @@ export class Metrics implements OnInit {
   }
 
   private defaultDailyRange(): { start: string; end: string } {
-    const now = new Date();
-    const end = now.toISOString().split('T')[0];
-    const startMs = new Date(now.getTime() - 29 * 24 * 60 * 60 * 1000);
-    const start = startMs.toISOString().split('T')[0];
-    return { start, end };
+    const end = this.today;
+    return { start: addDays(end, -29), end };
   }
 
   private formatShortDate(isoDate: string): string {

@@ -392,6 +392,13 @@ export const COPY = {
       monthly: 'Mensal',
       daily: 'Diário',
       apply: 'Aplicar',
+      rangeHint: 'Até 90 dias por consulta, sem datas futuras.',
+      rangeErrors: {
+        FUTURE: 'Escolha datas até hoje.',
+        ORDER: 'A data inicial precisa ser antes da final.',
+        TOO_LONG: 'O intervalo pode ter no máximo 90 dias.',
+      },
+      loadError: 'Não foi possível carregar o gráfico desse período. Tente de novo.',
       kpis: {
         monitorados: {
           label: 'Usuários na base monitorada',

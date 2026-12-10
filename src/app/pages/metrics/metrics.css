@@ -427,6 +427,23 @@
   cursor: not-allowed;
 }
 
+/* Limite da API: até 90 dias por consulta */
+.range-note {
+  flex-basis: 100%;
+  margin: -0.25rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.range-note.error {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.growth-load-error {
+  margin: -1rem 0 1.25rem;
+}
+
 @media (max-width: 600px) {
   .growth-controls {
     flex-direction: column;
