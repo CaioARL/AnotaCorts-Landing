@@ -1,5 +1,13 @@
 import { CommonModule } from '@angular/common';
-import { Component, computed, DestroyRef, inject, OnInit, signal } from '@angular/core';
+import {
+  Component,
+  computed,
+  DestroyRef,
+  inject,
+  OnInit,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { APP_STORE_URLS, AppStoreUrls } from '../../config/app-store.config';
@@ -20,6 +28,7 @@ type FeatureItem = (typeof COPY.home.features.groups)[number]['items'][number];
   selector: 'app-home',
   imports: [CommonModule, RouterLink, Navbar, Footer, GlobeMap],
   templateUrl: './home.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './home.css',
 })
 export class Home implements OnInit {

@@ -15,6 +15,10 @@ module.exports = defineConfig([
     ],
     processor: angular.processInlineTemplates,
     rules: {
+      // Angular 22: a migração oficial marcou os componentes como ChangeDetectionStrategy.Eager para manter o
+      // comportamento anterior. A troca para OnPush (o novo padrão) fica para ser feita componente a componente,
+      // conferindo na tela; até lá a regra não bloqueia o lint
+      '@angular-eslint/prefer-on-push-component-change-detection': 'off',
       '@angular-eslint/directive-selector': [
         'error',
         {

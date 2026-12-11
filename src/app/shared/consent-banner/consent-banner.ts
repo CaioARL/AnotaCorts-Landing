@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 import { AnalyticsService } from '../../services/analytics.service';
@@ -14,6 +14,7 @@ import { AnalyticsService } from '../../services/analytics.service';
   selector: 'app-consent-banner',
   imports: [RouterLink],
   templateUrl: './consent-banner.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './consent-banner.css',
 })
 export class ConsentBanner {

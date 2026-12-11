@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { APP_VERSION, AppVersion } from '../../config/version.config';
 import { COPY } from '../../config/copy';
@@ -9,6 +9,7 @@ import { Footer } from '../../shared/footer/footer';
   selector: 'app-terms',
   imports: [RouterLink, Navbar, Footer],
   templateUrl: './terms.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './terms.css',
 })
 export class Terms {

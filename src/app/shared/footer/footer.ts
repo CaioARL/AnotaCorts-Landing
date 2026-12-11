@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { COPY } from '../../config/copy';
 import { APP_VERSION, AppVersion } from '../../config/version.config';
@@ -8,6 +8,7 @@ import { APP_VERSION, AppVersion } from '../../config/version.config';
   standalone: true,
   imports: [RouterLink],
   templateUrl: './footer.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './footer.css',
 })
 export class Footer {

@@ -8,6 +8,7 @@ import {
   OnDestroy,
   SimpleChanges,
   ViewChild,
+  ChangeDetectionStrategy,
 } from '@angular/core';
 import * as maplibregl from 'maplibre-gl';
 import { LandingStats } from '../../pages/home/home';
@@ -106,6 +107,7 @@ const ARC_CONNECTIONS: [string, string][] = [
   standalone: true,
   imports: [CommonModule],
   templateUrl: './globe-map.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './globe-map.css',
 })
 export class GlobeMap implements AfterViewInit, OnChanges, OnDestroy {

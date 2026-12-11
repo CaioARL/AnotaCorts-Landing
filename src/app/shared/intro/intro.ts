@@ -6,6 +6,7 @@ import {
   inject,
   signal,
   viewChild,
+  ChangeDetectionStrategy,
 } from '@angular/core';
 
 const SEEN_KEY = 'anotacorts-intro-seen';
@@ -48,6 +49,7 @@ interface Particle {
 @Component({
   selector: 'app-intro',
   templateUrl: './intro.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './intro.css',
 })
 export class Intro {

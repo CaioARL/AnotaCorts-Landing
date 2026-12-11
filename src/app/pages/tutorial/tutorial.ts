@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { APP_VERSION, AppVersion } from '../../config/version.config';
 import { COPY } from '../../config/copy';
@@ -23,6 +23,7 @@ interface SearchItem {
   selector: 'app-tutorial',
   imports: [CommonModule, RouterLink, Navbar, Footer],
   templateUrl: './tutorial.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './tutorial.css',
 })
 export class Tutorial {
@@ -89,7 +90,8 @@ export class Tutorial {
       sectionId: 'dashboard',
       title: 'Escolher o período (Diário, Semana, Mês, Ano)',
       description: 'Filtrar dados por dia, semana, mês, ano ou datas personalizadas',
-      keywords: 'periodo diario dia semana mes ano personalizado data filtro datas dashboard inicio',
+      keywords:
+        'periodo diario dia semana mes ano personalizado data filtro datas dashboard inicio',
     },
     {
       sectionId: 'dashboard',
@@ -222,13 +224,15 @@ export class Tutorial {
       sectionId: 'equipe',
       title: 'Dar acesso ao app para o colaborador',
       description: 'Convidar por e-mail e escolher as permissões',
-      keywords: 'acesso app convite email permissões modelo barbeiro recepção gerente colaborador login',
+      keywords:
+        'acesso app convite email permissões modelo barbeiro recepção gerente colaborador login',
     },
     {
       sectionId: 'equipe',
       title: 'Pausar, lançar vale ou encerrar colaborador',
       description: 'Ações de cada colaborador e o limite de vagas do plano',
-      keywords: 'pausar vale adiantamento encerrar remover restaurar limite vagas plano colaborador',
+      keywords:
+        'pausar vale adiantamento encerrar remover restaurar limite vagas plano colaborador',
     },
     {
       sectionId: 'equipe',

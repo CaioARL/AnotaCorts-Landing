@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { APP_VERSION, AppVersion } from '../../config/version.config';
 import { COPY } from '../../config/copy';
@@ -9,6 +9,7 @@ import { Footer } from '../../shared/footer/footer';
   selector: 'app-privacy',
   imports: [RouterLink, Navbar, Footer],
   templateUrl: './privacy.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './privacy.css',
 })
 export class Privacy {

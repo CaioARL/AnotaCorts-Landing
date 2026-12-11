@@ -1,5 +1,13 @@
 import { CommonModule } from '@angular/common';
-import { Component, DestroyRef, OnInit, computed, inject, signal } from '@angular/core';
+import {
+  Component,
+  DestroyRef,
+  OnInit,
+  computed,
+  inject,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { NgxEchartsDirective } from 'ngx-echarts';
@@ -89,6 +97,7 @@ interface UserBaseSummary {
   selector: 'app-metrics',
   imports: [CommonModule, RouterLink, NgxEchartsDirective, Navbar, Footer],
   templateUrl: './metrics.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './metrics.css',
 })
 export class Metrics implements OnInit {

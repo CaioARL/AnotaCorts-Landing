@@ -1,4 +1,12 @@
-import { Component, HostListener, OnInit, inject, input, signal } from '@angular/core';
+import {
+  Component,
+  HostListener,
+  OnInit,
+  inject,
+  input,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { PLATFORM_ID } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
@@ -9,6 +17,7 @@ import { COPY } from '../../config/copy';
   standalone: true,
   imports: [RouterLink, RouterLinkActive],
   templateUrl: './navbar.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './navbar.css',
 })
 export class Navbar implements OnInit {
