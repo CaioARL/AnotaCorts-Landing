@@ -23,7 +23,7 @@
     "@angular/router": "22.3.3",
     "echarts": "^6.1.0",
     "globe.gl": "^2.46.2",
-    "maplibre-gl": "^6.22.0",
+    "maplibre-gl": "^6.23.0",
     "ngx-echarts": "^22.0.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.9.1"
